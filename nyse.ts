@@ -13,7 +13,7 @@ export interface NYSEMarket {
   isHolidayOrWeekend(): boolean;
 }
 
-// All NYSE markets observe U.S. holidays as listed below for 2023, 2024, and 2025.
+// All NYSE markets observe U.S. holidays as listed below for 2025, 2026, and 2027.
 // Source: https://www.nyse.com/markets/hours-calendars
 export class NYSEMarket implements NYSEMarket {
   readonly holidays: CalendarTy = {
@@ -37,6 +37,17 @@ export class NYSEMarket implements NYSEMarket {
       September: [7],
       November: [26],
       December: [25]
+    },
+    2027: {
+      January: [1, 18],
+      February: [15],
+      March: [26],
+      May: [31],
+      June: [18],
+      July: [5],
+      September: [6],
+      November: [25],
+      December: [24]
     }
   };
   readonly earlyCloseDays: CalendarTy = {
@@ -48,6 +59,9 @@ export class NYSEMarket implements NYSEMarket {
     2026: {
       July: [3],
       December: [24]
+    },
+    2027: {
+      November: [26]
     }
   };
 
